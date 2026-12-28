@@ -1,4 +1,7 @@
 # PinkSale Telegram Bot Alert
+
+Found this useful? **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/PinkSale-last-presale-tokens-bot/blob/main/.github/DONATE.md#crypto)
+
 **A telegram group channel about a bot that sends quickly the last presale tokens added in pinksale.finance.
 https://t.me/trackingpinksale**
 
